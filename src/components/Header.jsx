@@ -21,12 +21,12 @@ export default function Header() {
         <NavLink to="/" className="flex items-center gap-3">
           <img
             src="/images/logo.png"
-            alt="PA’L CALL CENTER"
+            alt="PAL CALL CENTER"
             className="h-9 w-9 rounded-lg"
           />
           <div className="leading-tight">
             <div className="font-extrabold tracking-tight text-slate-900">
-              PA’L CALL CENTER
+              PAL CALL CENTER
             </div>
             <div className="text-xs text-slate-500">
               Call center jobs + referrals
@@ -86,17 +86,16 @@ export default function Header() {
       {open && (
         <div className="md:hidden bg-white border-t border-slate-900/10">
           <div className="container-max py-4 space-y-2">
-            <NavLink to="/jobs" className={({ isActive }) => link(isActive)} onClick={() => setOpen(false)}>
-              Oportunidades
-            </NavLink>
 
-            <NavLink to="/no-experience" className={({ isActive }) => link(isActive)} onClick={() => setOpen(false)}>
-              No Experience?
-            </NavLink>
-
-            <NavLink to="/post" className="btn btn-dark w-full mt-3" onClick={() => setOpen(false)}>
+          <NavLink to="/post" className="btn btn-dark w-full mt-3" onClick={() => setOpen(false)}>
               Publicar oportunidad
             </NavLink>
+
+            <NavLink to="/post" className="btn btn-primary w-full mt-3" onClick={() => setOpen(false)}>
+Bootcamp            </NavLink>
+
+         
+           
           </div>
         </div>
       )}

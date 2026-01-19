@@ -11,7 +11,7 @@ export default function Footer() {
             />
           </div>
           <div className="font-extrabold tracking-tight text-slate-900">
-            PA’L CALL CENTER
+            PAL CALL CENTER
           </div>
         </div>
 

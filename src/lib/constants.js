@@ -1,8 +1,8 @@
 export const BRAND = {
-    name: "PA’L CALL CENTER",
+    name: "PAL CALL CENTER",
     tagline: "Encuentra posiciones reales y contacta directo por WhatsApp.",
     whatsappPrefill:
-      "Hola, vi tu publicación en PA’L CALL CENTER. Quiero más información para aplicar.",
+      "Hola, vi tu publicación en PAL CALL CENTER. Quiero más información para aplicar.",
   };
   
   export const FILTERS = {
