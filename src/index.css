@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- tu CSS custom debajo (lo que ya te di) ---- */
+:root{
+  --brand-navy: #001149;
+  --brand-green: #16A373;
+
+  --bg: #ffffff;
+  --text: #0b1220;
+  --muted: #5b677a;
+
+  --border: rgba(15, 23, 42, .10);
+  --shadow: 0 10px 30px rgba(2, 6, 23, .08);
+  --shadow-sm: 0 6px 18px rgba(2, 6, 23, .06);
+}
+
+html, body { height: 100%; }
+body{
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container-max{
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.card{
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  transition: transform .12s ease, filter .12s ease, background .12s ease;
+  user-select: none;
+}
+.btn:hover{ transform: translateY(-1px); }
+.btn:active{ transform: translateY(0); }
+.btn:focus-visible{ outline: none; box-shadow: 0 0 0 4px rgba(0,17,73,.14); }
+
+.btn-primary{
+  background: var(--brand-green);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(22,163,115,.25);
+}
+.btn-dark{
+  background: var(--brand-navy);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(0,17,73,.18);
+}
+.btn-outline{
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.link{
+  font-weight: 700;
+  color: #4b5563;
+}
+.link:hover{ color: var(--brand-navy); }
+
+.pill{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  background: rgba(22,163,115,.10);
+  border: 1px solid rgba(22,163,115,.18);
+  color: #0f7b59;
+}
+
+.chip{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,.08);
+}
+
+.input{
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid rgba(15,23,42,.12);
+  color: var(--text);
+}
+.input:focus{
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(0,17,73,.10);
+  border-color: rgba(0,17,73,.20);
+}
+
+textarea.textarea{
+  width: 100%;
+  min-height: 150px;
+  padding: 14px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid rgba(15,23,42,.12);
+}
+textarea.textarea:focus{
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(0,17,73,.10);
+  border-color: rgba(0,17,73,.20);
+}
