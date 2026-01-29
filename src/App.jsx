@@ -8,7 +8,7 @@ import PostJob from "./pages/PostJob";
 import NoExperience from "./pages/NoExperience";
 import NotFound from "./pages/NotFound";
 import Jobs from "./pages/Jobs";
-
+import Admin from "./pages/Admin";
 
 export default function App() {
   return (
@@ -20,9 +20,12 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/post" element={<PostJob />} />
           <Route path="/no-experience" element={<NoExperience />} />
-          <Route path="*" element={<NotFound />} />
           <Route path="/jobs" element={<Jobs />} />
 
+          {/* ✅ admin */}
+          <Route path="/admin" element={<Admin />} />
+
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
 
